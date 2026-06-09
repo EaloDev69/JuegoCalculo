@@ -1,0 +1,361 @@
+
+
+Version:	3.50
+CmdLine:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.011.000_000
+Java max ver:	
+JRE paths:	jre
+Check launcher:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\jre\bin\javaw.exe (not found)
+64-bit search:	SOFTWARE\JavaSoft\Java Runtime Environment...
+Check:		SOFTWARE\JavaSoft\Java Runtime Environment\1.8
+Version string: 1.008.000 / 64-Bit (Ignore)
+Ignore:		1.008.000
+Check:		SOFTWARE\JavaSoft\Java Runtime Environment\1.8.0_401
+Version string: 1.008.000_401 / 64-Bit (Ignore)
+Ignore:		1.008.000_401
+32-bit search:	SOFTWARE\JavaSoft\Java Runtime Environment...
+64-bit search:	SOFTWARE\JavaSoft\Java Development Kit...
+32-bit search:	SOFTWARE\JavaSoft\Java Development Kit...
+64-bit search:	SOFTWARE\JavaSoft\JRE...
+32-bit search:	SOFTWARE\JavaSoft\JRE...
+64-bit search:	SOFTWARE\JavaSoft\JDK...
+Check:		SOFTWARE\JavaSoft\JDK\24.0.2
+Version string: 1.024.000_002 / 64-Bit (OK)
+Check launcher:	C:\Program Files\Java\jdk-24\bin\javaw.exe (OK)
+Match:		1.024.000_002
+Runtime used:	1.024.000_002 (64-bit)
+Main class:	com.mycompany.calculoproyectoJuego.Game
+Add classpath:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\target\CalculoProyectoJuego-1.0-SNAPSHOT.jar
+Launcher:	C:\Program Files\Java\jdk-24\bin\javaw.exe
+Launcher args:	--module-path lib --add-modules javafx.controls,javafx.fxml,javafx.graphics -classpath "C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego.exe;C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\target\CalculoProyectoJuego-1.0-SNAPSHOT.jar" com.mycompany.calculoproyectoJuego.Game
+Args length:	333/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.011.000_000
+Java max ver:	
+JRE paths:	jre
+Check launcher:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\jre\bin\javaw.exe (OK)
+Version string: 1.024.000_002 / 64-Bit (OK)
+Main class:	com.mycompany.calculoproyectoJuego.Game
+Add classpath:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\target\CalculoProyectoJuego-1.0-SNAPSHOT.jar
+Launcher:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\jre\bin\javaw.exe
+Launcher args:	--module-path lib --add-modules javafx.controls,javafx.fxml,javafx.graphics -classpath "C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego.exe;C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\target\CalculoProyectoJuego-1.0-SNAPSHOT.jar" com.mycompany.calculoproyectoJuego.Game
+Args length:	333/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.011.000_000
+Java max ver:	
+JRE paths:	jre
+Check launcher:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\jre\bin\javaw.exe (OK)
+Version string: 1.024.000_002 / 64-Bit (OK)
+Main class:	com.mycompany.calculoproyectoJuego.Game
+Add classpath:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego-1.0-SNAPSHOT.jar
+Launcher:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\jre\bin\javaw.exe
+Launcher args:	--module-path lib --add-modules javafx.controls,javafx.fxml,javafx.graphics -classpath "C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego.exe;C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego-1.0-SNAPSHOT.jar" com.mycompany.calculoproyectoJuego.Game
+Args length:	331/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.011.000_000
+Java max ver:	
+JRE paths:	jre
+Check launcher:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\jre\bin\javaw.exe (OK)
+Version string: 1.024.000_002 / 64-Bit (OK)
+Main class:	com.mycompany.calculoproyectojuego.Game
+Add classpath:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego-1.0-SNAPSHOT.jar
+Launcher:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\jre\bin\javaw.exe
+Launcher args:	--module-path lib --add-modules javafx.controls,javafx.fxml,javafx.graphics -classpath "C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego.exe;C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego-1.0-SNAPSHOT.jar" com.mycompany.calculoproyectojuego.Game
+Args length:	331/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.011.000_000
+Java max ver:	
+JRE paths:	jre
+Check launcher:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\jre\bin\javaw.exe (OK)
+Version string: 1.024.000_002 / 64-Bit (OK)
+Main class:	com.mycompany.calculoproyectojuego.Game
+Add classpath:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego-1.0-SNAPSHOT.jar
+Launcher:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\jre\bin\javaw.exe
+Launcher args:	--module-path lib --add-modules javafx.controls,javafx.fxml,javafx.graphics -classpath "C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego.exe;C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego-1.0-SNAPSHOT.jar" com.mycompany.calculoproyectojuego.Game
+Args length:	331/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.011.000_000
+Java max ver:	
+JRE paths:	jre
+Check launcher:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\jre\bin\javaw.exe (OK)
+Version string: 1.024.000_002 / 64-Bit (OK)
+Main class:	com.mycompany.calculoproyectojuego.Game
+Add classpath:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego-1.0-SNAPSHOT.jar
+Launcher:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\jre\bin\javaw.exe
+Launcher args:	--module-path lib --add-modules javafx.controls,javafx.fxml,javafx.graphics -classpath "C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego.exe;C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego-1.0-SNAPSHOT.jar" com.mycompany.calculoproyectojuego.Game
+Args length:	331/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.011.000_000
+Java max ver:	
+JRE paths:	jre
+Check launcher:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\jre\bin\javaw.exe (OK)
+Version string: 1.024.000_002 / 64-Bit (OK)
+Main class:	com.mycompany.calculoproyectojuego.Game
+Add classpath:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego-1.0-SNAPSHOT.jar
+Launcher:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\jre\bin\javaw.exe
+Launcher args:	--module-path lib --add-modules javafx.controls,javafx.fxml,javafx.graphics -classpath "C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego.exe;C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\CalculoProyectoJuego-1.0-SNAPSHOT.jar" com.mycompany.calculoproyectojuego.Game
+Args length:	331/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\JuegoIntegralesDobles.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = 
+Substitute:	PATH = C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Users\USUARIO\AppData\Local\Microsoft\WindowsApps;C:\Users\USUARIO\.dotnet\tools;C:\Program Files\Java\jre-1.8\bin
+JRE paths:	;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Users\USUARIO\AppData\Local\Microsoft\WindowsApps;C:\Users\USUARIO\.dotnet\tools;C:\Program Files\Java\jre-1.8\bin
+Check launcher:	C:\Program Files\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files (x86)\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\system32\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\Wbem\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\WindowsPowerShell\v1.0\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\OpenSSH\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Git\cmd\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\dotnet\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common\bin\javaw.exe (not found)
+Check launcher:	C:\Users\USUARIO\AppData\Local\Microsoft\WindowsApps\bin\javaw.exe (not found)
+Check launcher:	C:\Users\USUARIO\.dotnet\tools\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Java\jre-1.8\bin\javaw.exe (OK)
+Version string: 1.008.000_401 / 64-Bit (Ignore)
+64-bit search:	SOFTWARE\JavaSoft\Java Runtime Environment...
+Check:		SOFTWARE\JavaSoft\Java Runtime Environment\1.8
+Version string: 1.008.000 / 64-Bit (Ignore)
+Ignore:		1.008.000
+Check:		SOFTWARE\JavaSoft\Java Runtime Environment\1.8.0_401
+Version string: 1.008.000_401 / 64-Bit (Ignore)
+Ignore:		1.008.000_401
+32-bit search:	SOFTWARE\JavaSoft\Java Runtime Environment...
+64-bit search:	SOFTWARE\JavaSoft\Java Development Kit...
+32-bit search:	SOFTWARE\JavaSoft\Java Development Kit...
+64-bit search:	SOFTWARE\JavaSoft\JRE...
+32-bit search:	SOFTWARE\JavaSoft\JRE...
+64-bit search:	SOFTWARE\JavaSoft\JDK...
+Check:		SOFTWARE\JavaSoft\JDK\24.0.2
+Version string: 1.024.000_002 / 64-Bit (OK)
+Check launcher:	C:\Program Files\Java\jdk-24\bin\javaw.exe (OK)
+Match:		1.024.000_002
+Runtime used:	1.024.000_002 (64-bit)
+Launcher:	C:\Program Files\Java\jdk-24\bin\javaw.exe
+Launcher args:	-jar "C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\JuegoIntegralesDobles.exe"
+Args length:	102/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\JuegoIntegralesDobles.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = 
+Substitute:	PATH = C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Users\USUARIO\AppData\Local\Microsoft\WindowsApps;C:\Users\USUARIO\.dotnet\tools;C:\Program Files\Java\jre-1.8\bin
+JRE paths:	;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Users\USUARIO\AppData\Local\Microsoft\WindowsApps;C:\Users\USUARIO\.dotnet\tools;C:\Program Files\Java\jre-1.8\bin
+Check launcher:	C:\Program Files\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files (x86)\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\system32\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\Wbem\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\WindowsPowerShell\v1.0\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\OpenSSH\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Git\cmd\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\dotnet\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common\bin\javaw.exe (not found)
+Check launcher:	C:\Users\USUARIO\AppData\Local\Microsoft\WindowsApps\bin\javaw.exe (not found)
+Check launcher:	C:\Users\USUARIO\.dotnet\tools\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Java\jre-1.8\bin\javaw.exe (OK)
+Version string: 1.008.000_401 / 64-Bit (Ignore)
+64-bit search:	SOFTWARE\JavaSoft\Java Runtime Environment...
+Check:		SOFTWARE\JavaSoft\Java Runtime Environment\1.8
+Version string: 1.008.000 / 64-Bit (Ignore)
+Ignore:		1.008.000
+Check:		SOFTWARE\JavaSoft\Java Runtime Environment\1.8.0_401
+Version string: 1.008.000_401 / 64-Bit (Ignore)
+Ignore:		1.008.000_401
+32-bit search:	SOFTWARE\JavaSoft\Java Runtime Environment...
+64-bit search:	SOFTWARE\JavaSoft\Java Development Kit...
+32-bit search:	SOFTWARE\JavaSoft\Java Development Kit...
+64-bit search:	SOFTWARE\JavaSoft\JRE...
+32-bit search:	SOFTWARE\JavaSoft\JRE...
+64-bit search:	SOFTWARE\JavaSoft\JDK...
+Check:		SOFTWARE\JavaSoft\JDK\24.0.2
+Version string: 1.024.000_002 / 64-Bit (OK)
+Check launcher:	C:\Program Files\Java\jdk-24\bin\javaw.exe (OK)
+Match:		1.024.000_002
+Runtime used:	1.024.000_002 (64-bit)
+Launcher:	C:\Program Files\Java\jdk-24\bin\javaw.exe
+Launcher args:	--module-path lib --add-modules javafx.controls,javafx.fxml,javafx.graphics -jar "C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\JuegoIntegralesDobles.exe"
+Args length:	178/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\JuegoIntegralesDobles.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = 
+Substitute:	PATH = C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Users\USUARIO\AppData\Local\Microsoft\WindowsApps;C:\Users\USUARIO\.dotnet\tools;C:\Program Files\Java\jre-1.8\bin
+JRE paths:	;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Users\USUARIO\AppData\Local\Microsoft\WindowsApps;C:\Users\USUARIO\.dotnet\tools;C:\Program Files\Java\jre-1.8\bin
+Check launcher:	C:\Program Files\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files (x86)\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\system32\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\Wbem\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\WindowsPowerShell\v1.0\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\OpenSSH\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Git\cmd\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\dotnet\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common\bin\javaw.exe (not found)
+Check launcher:	C:\Users\USUARIO\AppData\Local\Microsoft\WindowsApps\bin\javaw.exe (not found)
+Check launcher:	C:\Users\USUARIO\.dotnet\tools\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Java\jre-1.8\bin\javaw.exe (OK)
+Version string: 1.008.000_401 / 64-Bit (Ignore)
+64-bit search:	SOFTWARE\JavaSoft\Java Runtime Environment...
+Check:		SOFTWARE\JavaSoft\Java Runtime Environment\1.8
+Version string: 1.008.000 / 64-Bit (Ignore)
+Ignore:		1.008.000
+Check:		SOFTWARE\JavaSoft\Java Runtime Environment\1.8.0_401
+Version string: 1.008.000_401 / 64-Bit (Ignore)
+Ignore:		1.008.000_401
+32-bit search:	SOFTWARE\JavaSoft\Java Runtime Environment...
+64-bit search:	SOFTWARE\JavaSoft\Java Development Kit...
+32-bit search:	SOFTWARE\JavaSoft\Java Development Kit...
+64-bit search:	SOFTWARE\JavaSoft\JRE...
+32-bit search:	SOFTWARE\JavaSoft\JRE...
+64-bit search:	SOFTWARE\JavaSoft\JDK...
+Check:		SOFTWARE\JavaSoft\JDK\24.0.2
+Version string: 1.024.000_002 / 64-Bit (OK)
+Check launcher:	C:\Program Files\Java\jdk-24\bin\javaw.exe (OK)
+Match:		1.024.000_002
+Runtime used:	1.024.000_002 (64-bit)
+Launcher:	C:\Program Files\Java\jdk-24\bin\javaw.exe
+Launcher args:	--module-path lib --add-modules javafx.controls,javafx.fxml,javafx.graphics -jar "C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\JuegoIntegralesDobles.exe"
+Args length:	178/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\JuegoIntegralesDobles.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = 
+Substitute:	PATH = C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Users\USUARIO\AppData\Local\Microsoft\WindowsApps;C:\Users\USUARIO\.dotnet\tools;C:\Program Files\Java\jre-1.8\bin
+JRE paths:	;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Users\USUARIO\AppData\Local\Microsoft\WindowsApps;C:\Users\USUARIO\.dotnet\tools;C:\Program Files\Java\jre-1.8\bin
+Check launcher:	C:\Program Files\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files (x86)\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\system32\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\Wbem\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\WindowsPowerShell\v1.0\bin\javaw.exe (not found)
+Check launcher:	C:\Windows\System32\OpenSSH\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Git\cmd\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\dotnet\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common\bin\javaw.exe (not found)
+Check launcher:	C:\Users\USUARIO\AppData\Local\Microsoft\WindowsApps\bin\javaw.exe (not found)
+Check launcher:	C:\Users\USUARIO\.dotnet\tools\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Java\jre-1.8\bin\javaw.exe (OK)
+Version string: 1.008.000_401 / 64-Bit (Ignore)
+64-bit search:	SOFTWARE\JavaSoft\Java Runtime Environment...
+Check:		SOFTWARE\JavaSoft\Java Runtime Environment\1.8
+Version string: 1.008.000 / 64-Bit (Ignore)
+Ignore:		1.008.000
+Check:		SOFTWARE\JavaSoft\Java Runtime Environment\1.8.0_401
+Version string: 1.008.000_401 / 64-Bit (Ignore)
+Ignore:		1.008.000_401
+32-bit search:	SOFTWARE\JavaSoft\Java Runtime Environment...
+64-bit search:	SOFTWARE\JavaSoft\Java Development Kit...
+32-bit search:	SOFTWARE\JavaSoft\Java Development Kit...
+64-bit search:	SOFTWARE\JavaSoft\JRE...
+32-bit search:	SOFTWARE\JavaSoft\JRE...
+64-bit search:	SOFTWARE\JavaSoft\JDK...
+Check:		SOFTWARE\JavaSoft\JDK\24.0.2
+Version string: 1.024.000_002 / 64-Bit (OK)
+Check launcher:	C:\Program Files\Java\jdk-24\bin\javaw.exe (OK)
+Match:		1.024.000_002
+Runtime used:	1.024.000_002 (64-bit)
+Launcher:	C:\Program Files\Java\jdk-24\bin\javaw.exe
+Launcher args:	--module-path lib --add-modules javafx.controls,javafx.fxml,javafx.graphics -jar "C:\Users\USUARIO\Documents\NetBeansProjects\CalculoProyectoJuego\dist\JuegoIntegralesDobles.exe"
+Args length:	178/32768 chars
+Exit code:	0
